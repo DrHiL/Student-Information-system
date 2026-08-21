@@ -3,7 +3,7 @@ import AppRoutes from "./routes/AppRoutes";
 
 function App(){
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/Student-Information-System">
     <AppRoutes />  
     </BrowserRouter>
   );
