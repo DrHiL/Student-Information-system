@@ -1,0 +1,50 @@
+.login-page-background {
+  min-height: 100vh;
+  width: 100%;
+  background-image: url("../assets/images/RUPP.jpeg");
+  background-repeat:no-repeat;
+  background-size:cover;
+  
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+ 
+.login-card {
+  background-color: #ffffff;
+  border-radius: 20px;
+  padding: 40px 30px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+ 
+.login-title {
+  font-weight: bold;
+  margin-bottom: 25px;
+  color : green;
+}
+ 
+.login-button {
+  margin-top: 10px;
+}
+ 
+.signup-text {
+  margin-top: 15px;
+  font-size: 14px;
+  text-decoration: none;
+}
+ 
+.it-center-text {
+  margin-top: 20px;
+  font-size: 0.9rem;
+  color: #ffffff;
+  text-decoration: none;
+  a{
+    color: rgb(57, 255, 7);
+  }
+}
+ 

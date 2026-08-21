@@ -1,0 +1,45 @@
+.home-page-background {
+  background-color: #e5deeb;
+  min-height: 100vh;
+}
+
+.home-page-background .card {
+  border: none;
+  border-radius: 14px;
+  box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.home-page-background .card-title {
+  color: #b02a37;
+  font-weight: bold;
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.home-page-background .list-group-item {
+  border: none;
+  padding: 14px 20px;
+  font-size: 15px;
+}
+
+.home-page-background .list-group-item:hover {
+  background-color: #f8d7da;
+  color: #b02a37;
+}
+
+.home-page-background .badge {
+  border-radius: 20px;
+  padding: 6px 12px;
+  font-weight: normal;
+}
+
+.home-page-background .border-bottom:last-child {
+  border-bottom: none !important;
+}
+
+.sidebar-scroll {
+  position: sticky;
+  top: 20px;
+  max-height: 95vh;
+  overflow-y: auto;
+}
