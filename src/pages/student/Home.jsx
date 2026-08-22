@@ -13,8 +13,7 @@ import "../student/styles/Home.css";
 
 /** Combining all of the components together */
 function Home() {
-  // Runs when the Logout button is clicked - signs the student out
-  // of Firebase, then sends them back to the Login page.
+  
   const navigate = useNavigate();
 
   const handleLogout = async () => {
