@@ -13,7 +13,7 @@ import "../student/styles/Home.css";
 
 /** Combining all of the components together */
 function Home() {
-  
+
   const navigate = useNavigate();
 
   const handleLogout = async () => {
@@ -38,12 +38,7 @@ function Home() {
             <SupportSection />
 
             {/* Logout button - sits below Support, at the bottom of the sidebar */}
-            <button
-              className="btn btn-danger w-100 mt-4"
-              onClick={handleLogout}
-            >
-              Logout
-            </button>
+            <button className="btn btn-danger w-100 mt-4" onClick={handleLogout} > Logout </button>
           </div>
         </div>
       </div>
