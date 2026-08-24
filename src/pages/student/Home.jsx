@@ -37,8 +37,8 @@ function Home() {
             <AdvisingSection />
             <SupportSection />
 
-            {/* Logout button - sits below Support, at the bottom of the sidebar */}
             <button className="btn btn-danger w-100 mt-4" onClick={handleLogout} > Logout </button>
+            
           </div>
         </div>
       </div>
